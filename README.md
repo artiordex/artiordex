@@ -9,9 +9,7 @@
 =============================================================================
 -->
 
-<p align="center">
-  <img width="180" height="180" alt="ARTIORDEX 이전 파란 부엉이 로고" src="https://github.com/user-attachments/assets/919e9efd-8e4b-4171-af46-46a195d98968" />
-</p>
+![ARTIORDEX — 이전 부엉이 로고](./assets/artiordex-banner.webp)
 
 **민시우  ·  Shiwoo Min**<br>
 [Portfolio](https://artiordex.github.io/) · [LinkedIn](https://www.linkedin.com/in/shiwoo-min-a493aa263/) · [Email](mailto:artiordex@gmail.com)
