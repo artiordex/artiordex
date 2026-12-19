@@ -2,41 +2,84 @@
 =============================================================================
 파일명: artiordex-banner.svg
 경로: assets/artiordex-banner.svg
-목적: 이름과 저녁 물가 풍경으로 GitHub 프로필의 첫 화면을 구성함
+목적: AI 응용 분야를 겹친 유리판 형태로 표현함
 작성자: AI전략팀
 작성일: 2026-12-20
 수정일: 2026-12-20
 =============================================================================
 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 308" width="1280" height="308" role="img" aria-labelledby="title">
-  <title id="title">Shiwoo Min</title>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title">
+  <title id="title">Applied AI</title>
   <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-      <stop stop-color="#142941"/>
-      <stop offset=".68" stop-color="#476989"/>
-      <stop offset="1" stop-color="#91a7b6"/>
+    <radialGradient id="bg" cx=".77" cy=".94" r=".65"><stop stop-color="#152e5e"/><stop offset="1" stop-color="#090d16"/></radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2=".97" y2=".58">
+      <stop stop-color="#0a1121"/><stop offset=".4" stop-color="#0e2e7c"/><stop offset=".84" stop-color="#145efe"/><stop offset="1" stop-color="#99f3ff"/>
     </linearGradient>
-    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
-      <stop stop-color="#496783"/>
-      <stop offset="1" stop-color="#1f3a54"/>
+    <linearGradient id="edge" x1="0" y1=".3" x2="1" y2=".6">
+      <stop stop-color="#5275e9"/><stop offset=".22" stop-color="#142764"/><stop offset=".55" stop-color="#3988ff"/><stop offset=".84" stop-color="#f3fffb"/><stop offset="1" stop-color="#54b0ff"/>
     </linearGradient>
-    <linearGradient id="shade">
-      <stop stop-color="#0e2137"/>
-      <stop offset=".49" stop-color="#11263e"/>
-      <stop offset=".59" stop-color="#122941" stop-opacity=".82"/>
-      <stop offset=".76" stop-color="#132a43" stop-opacity="0"/>
-    </linearGradient>
+    <rect id="leaf" x="-88" y="-141" width="176" height="282" rx="19" fill="url(#glass)" fill-opacity=".34" stroke="url(#edge)" stroke-width="2"/>
   </defs>
-  <path fill="url(#sky)" d="M0 0h1280v308H0z"/>
-  <circle cx="989" cy="103" r="39" fill="#ffedca"/>
-  <path fill="#dee4e1" opacity=".25" d="M809 121q42-5 67-2l61 3-181 1zm242 14 41-6 133 6zm-304-57 54-2 62 3H711z"/>
-  <path fill="#3a5875" d="M489 200q56-30 86-26l81-35 29 2 39-20 35 10 23 14 36 3 27 13 28 4 36 17 56-4 34-16 34-2 20-12 38-10 17-12 34-9 29 5 43-13 66 6v105H489z"/>
-  <path fill="#294865" d="M514 157q45-20 87 2t64 17l13-3 59-18 28 5 42 17 22 1 55 15 39 2 45-5 29-6 45-17 17 1 28-11 29 1 62-23 25-6 35-17 42 4v108H514z"/>
-  <path fill="#19364f" d="M510 178q89-42 154-12l50 23 37 1 40 10 33 5 58 9H510zm505 36 59-24 18-2 23-9 31-3 42-12 46-22 46-9v81z"/>
-  <path fill="url(#water)" d="M0 211h1280v97H0z"/>
-  <path fill="none" stroke="#b8c9ce" opacity=".4" stroke-linecap="round" d="M747 212h337m-317 7h122m36 0h23m94 2h124m-322 8h54m36 9h19m-192 3h97m-64 16h45m216-9h112m-148 23h74m-229 19h98m-224-9h56"/>
-  <path fill="#ffe8bf" d="m970 214 42 1-49 1zm12 5 32 1-48 1zm-4 5 23 1-37 2zm-7 7 32-1 15 2-48 1zm-10 9 34-2 10 2-22 1zm24 6 29 2-37 1zm-18 9 31-1-14 3zm16 10 16-1 10 2-25 1zm-14 11 25 1-19 2z"/>
-  <path fill="#0f263c" d="M410 308v-34l320-33 48 6 24 10 21 2 52 17 29 12 65 20zm414 0 15-12 24-2 24-12 26-7 20-18 32-3 26-11 15-2 27-21 37-13v101z"/>
-  <path fill="url(#shade)" d="M0 0h1280v308H0z"/>
-  <text x="80" y="191" fill="#fff9ef" font-family="Georgia, 'Times New Roman', serif" font-size="109" letter-spacing="-3">Shiwoo Min</text>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <g>
+    <use xlink:href="#leaf" transform="translate(781 255.5) rotate(7)"/>
+    <use xlink:href="#leaf" transform="translate(791.6 249.3) rotate(10.7)"/>
+    <use xlink:href="#leaf" transform="translate(802.2 242.3) rotate(14.4)"/>
+    <use xlink:href="#leaf" transform="translate(812.8 234.7) rotate(18.2)"/>
+    <use xlink:href="#leaf" transform="translate(823.4 226.4) rotate(21.9)"/>
+    <use xlink:href="#leaf" transform="translate(834 217.6) rotate(25.6)"/>
+    <use xlink:href="#leaf" transform="translate(844.6 208.4) rotate(29.3)"/>
+    <use xlink:href="#leaf" transform="translate(855.2 198.9) rotate(33)"/>
+    <use xlink:href="#leaf" transform="translate(865.8 189.3) rotate(36.8)"/>
+    <use xlink:href="#leaf" transform="translate(876.4 179.6) rotate(40.5)"/>
+    <use xlink:href="#leaf" transform="translate(887 170) rotate(44.2)"/>
+    <use xlink:href="#leaf" transform="translate(897.6 160.5) rotate(47.9)"/>
+    <use xlink:href="#leaf" transform="translate(908.2 151.4) rotate(51.6)"/>
+    <use xlink:href="#leaf" transform="translate(918.8 142.6) rotate(55.4)"/>
+    <use xlink:href="#leaf" transform="translate(929.4 134.4) rotate(59.1)"/>
+    <use xlink:href="#leaf" transform="translate(939.9 126.8) rotate(62.8)"/>
+    <use xlink:href="#leaf" transform="translate(950.5 119.9) rotate(66.5)"/>
+    <use xlink:href="#leaf" transform="translate(961.1 113.8) rotate(70.2)"/>
+    <use xlink:href="#leaf" transform="translate(971.7 108.5) rotate(73.9)"/>
+    <use xlink:href="#leaf" transform="translate(982.3 104.2) rotate(77.7)"/>
+    <use xlink:href="#leaf" transform="translate(992.9 100.9) rotate(81.4)"/>
+    <use xlink:href="#leaf" transform="translate(1003.5 98.5) rotate(85.1)"/>
+    <use xlink:href="#leaf" transform="translate(1014.1 97.3) rotate(88.8)"/>
+    <use xlink:href="#leaf" transform="translate(1024.7 97) rotate(92.5)"/>
+    <use xlink:href="#leaf" transform="translate(1035.3 97.9) rotate(96.3)"/>
+    <use xlink:href="#leaf" transform="translate(1045.9 99.8) rotate(100)"/>
+    <use xlink:href="#leaf" transform="translate(1056.5 102.8) rotate(103.7)"/>
+    <use xlink:href="#leaf" transform="translate(1067.1 106.7) rotate(107.4)"/>
+    <use xlink:href="#leaf" transform="translate(1077.7 111.6) rotate(111.1)"/>
+    <use xlink:href="#leaf" transform="translate(1088.3 117.4) rotate(114.9)"/>
+    <use xlink:href="#leaf" transform="translate(1098.9 124) rotate(118.6)"/>
+    <use xlink:href="#leaf" transform="translate(1109.5 131.3) rotate(122.3)"/>
+    <use xlink:href="#leaf" transform="translate(1120.1 139.3) rotate(126)"/>
+    <use xlink:href="#leaf" transform="translate(1130.7 147.9) rotate(129.7)"/>
+    <use xlink:href="#leaf" transform="translate(1141.3 156.8) rotate(133.5)"/>
+    <use xlink:href="#leaf" transform="translate(1151.9 166.2) rotate(137.2)"/>
+    <use xlink:href="#leaf" transform="translate(1162.5 175.8) rotate(140.9)"/>
+    <use xlink:href="#leaf" transform="translate(1173.1 185.4) rotate(144.6)"/>
+    <use xlink:href="#leaf" transform="translate(1183.7 195.1) rotate(148.3)"/>
+    <use xlink:href="#leaf" transform="translate(1194.3 204.7) rotate(152.1)"/>
+    <use xlink:href="#leaf" transform="translate(1204.9 214) rotate(155.8)"/>
+    <use xlink:href="#leaf" transform="translate(1215.5 222.9) rotate(159.5)"/>
+    <use xlink:href="#leaf" transform="translate(1226.1 231.4) rotate(163.2)"/>
+    <use xlink:href="#leaf" transform="translate(1236.6 239.4) rotate(166.9)"/>
+    <use xlink:href="#leaf" transform="translate(1247.2 246.6) rotate(170.6)"/>
+    <use xlink:href="#leaf" transform="translate(1257.8 253.2) rotate(174.4)"/>
+    <use xlink:href="#leaf" transform="translate(1268.4 258.9) rotate(178.1)"/>
+    <use xlink:href="#leaf" transform="translate(1279 263.7) rotate(181.8)"/>
+    <use xlink:href="#leaf" transform="translate(1289.6 267.5) rotate(185.5)"/>
+    <use xlink:href="#leaf" transform="translate(1300.2 270.4) rotate(189.2)"/>
+    <use xlink:href="#leaf" transform="translate(1310.8 272.2) rotate(193)"/>
+    <use xlink:href="#leaf" transform="translate(1321.4 273) rotate(196.7)"/>
+    <use xlink:href="#leaf" transform="translate(1332 272.7) rotate(200.4)"/>
+    <use xlink:href="#leaf" transform="translate(1342.6 271.3) rotate(204.1)"/>
+    <use xlink:href="#leaf" transform="translate(1353.2 268.9) rotate(207.8)"/>
+    <use xlink:href="#leaf" transform="translate(1363.8 265.4) rotate(211.6)"/>
+    <use xlink:href="#leaf" transform="translate(1374.4 261) rotate(215.3)"/>
+    <use xlink:href="#leaf" transform="translate(1385 255.7) rotate(219)"/>
+  </g>
+  <text x="72" y="201" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="112" font-weight="600" letter-spacing="-5" textLength="545" lengthAdjust="spacingAndGlyphs">Applied AI</text>
 </svg>

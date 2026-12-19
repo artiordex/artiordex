@@ -9,9 +9,9 @@
 =============================================================================
 -->
 
-![Shiwoo Min](./assets/artiordex-banner.svg)
+![Applied AI](./assets/artiordex-banner.svg)
 
-I keep notes on what I learn with AI
+I use AI to **review documents** and **check data quality**
 
 [Portfolio](https://artiordex.github.io/) · [LinkedIn](https://www.linkedin.com/in/shiwoo-min-a493aa263/) · [Email](mailto:artiordex@gmail.com)
 
