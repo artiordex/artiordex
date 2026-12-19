@@ -2,35 +2,21 @@
 =============================================================================
 파일명: README.md
 경로: README.md
-목적: Artiordex 공개 개발 작업과 포트폴리오를 소개함
+목적: 개인 기록과 연락처를 간결한 영문으로 소개함
 작성자: AI전략팀
 작성일: 2025-08-06
 수정일: 2026-12-20
 =============================================================================
 -->
 
-![ARTIORDEX — 이전 부엉이 로고](./assets/artiordex-banner.webp)
+![Shiwoo Min](./assets/artiordex-banner.svg)
 
-**민시우  ·  Shiwoo Min**<br>
+I keep notes on what I learn with AI
+
 [Portfolio](https://artiordex.github.io/) · [LinkedIn](https://www.linkedin.com/in/shiwoo-min-a493aa263/) · [Email](mailto:artiordex@gmail.com)
 
-공공데이터를 찾고 문서의 근거를 검증하는 도구를 만듭니다<br>
-반복되는 업무는 코드와 테스트로 남겨 다음 실행을 자동화합니다
-
-### Selected work
-
-| Project | 주요 기능 |
-| :--- | :--- |
-| [**Kflow**](https://github.com/artiordex/task-flow) | 반복 업무와 에이전트 팀의 실행을 추적하고 검수·승인을 연결합니다 |
-| [**KMCP**](https://github.com/artiordex/mcp-stack) | 공공 API와 로컬 프로젝트 도구를 MCP 게이트웨이로 통합합니다 |
-| [**vector-engine**](https://github.com/artiordex/vector-engine) | Rust·C++에서 벡터 유사도와 검색 순위를 계산합니다 |
-| [**local-vllm**](https://github.com/artiordex/local-vllm) | 로컬 LLM 추론과 문서 검색·출처 표시를 제공합니다 |
-
-**Code**　Rust · C++ · TypeScript · Python<br>
-**Cloud**　Azure · Power BI · Power Platform
-
 <details>
-<summary>Writing, notes &amp; links</summary>
+<summary>Notes &amp; links</summary>
 
 **Artiordex**　[Overview](https://www.notion.so/artiordex/Artiordex-Official-Notion-20892a86c03b80acb32bccc3be49bc64?pvs=21) · [Tech insights](https://www.notion.so/artiordex/Artiordex-Tech-Insights-22792a86c03b80d68445e2a7ba53fefb?pvs=21) · [Consulting](https://www.notion.so/artiordex/Artiordex-Consulting-22792a86c03b808786d5dcbc1054e508?pvs=21) · [Projects](https://www.notion.so/artiordex/Artiordex-Project-20692a86c03b80e290e7f570db3f8024?pvs=21)
 

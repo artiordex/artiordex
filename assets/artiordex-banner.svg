@@ -1,0 +1,42 @@
+<!--
+=============================================================================
+파일명: artiordex-banner.svg
+경로: assets/artiordex-banner.svg
+목적: 이름과 저녁 물가 풍경으로 GitHub 프로필의 첫 화면을 구성함
+작성자: AI전략팀
+작성일: 2026-12-20
+수정일: 2026-12-20
+=============================================================================
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 308" width="1280" height="308" role="img" aria-labelledby="title">
+  <title id="title">Shiwoo Min</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#142941"/>
+      <stop offset=".68" stop-color="#476989"/>
+      <stop offset="1" stop-color="#91a7b6"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#496783"/>
+      <stop offset="1" stop-color="#1f3a54"/>
+    </linearGradient>
+    <linearGradient id="shade">
+      <stop stop-color="#0e2137"/>
+      <stop offset=".49" stop-color="#11263e"/>
+      <stop offset=".59" stop-color="#122941" stop-opacity=".82"/>
+      <stop offset=".76" stop-color="#132a43" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1280v308H0z"/>
+  <circle cx="989" cy="103" r="39" fill="#ffedca"/>
+  <path fill="#dee4e1" opacity=".25" d="M809 121q42-5 67-2l61 3-181 1zm242 14 41-6 133 6zm-304-57 54-2 62 3H711z"/>
+  <path fill="#3a5875" d="M489 200q56-30 86-26l81-35 29 2 39-20 35 10 23 14 36 3 27 13 28 4 36 17 56-4 34-16 34-2 20-12 38-10 17-12 34-9 29 5 43-13 66 6v105H489z"/>
+  <path fill="#294865" d="M514 157q45-20 87 2t64 17l13-3 59-18 28 5 42 17 22 1 55 15 39 2 45-5 29-6 45-17 17 1 28-11 29 1 62-23 25-6 35-17 42 4v108H514z"/>
+  <path fill="#19364f" d="M510 178q89-42 154-12l50 23 37 1 40 10 33 5 58 9H510zm505 36 59-24 18-2 23-9 31-3 42-12 46-22 46-9v81z"/>
+  <path fill="url(#water)" d="M0 211h1280v97H0z"/>
+  <path fill="none" stroke="#b8c9ce" opacity=".4" stroke-linecap="round" d="M747 212h337m-317 7h122m36 0h23m94 2h124m-322 8h54m36 9h19m-192 3h97m-64 16h45m216-9h112m-148 23h74m-229 19h98m-224-9h56"/>
+  <path fill="#ffe8bf" d="m970 214 42 1-49 1zm12 5 32 1-48 1zm-4 5 23 1-37 2zm-7 7 32-1 15 2-48 1zm-10 9 34-2 10 2-22 1zm24 6 29 2-37 1zm-18 9 31-1-14 3zm16 10 16-1 10 2-25 1zm-14 11 25 1-19 2z"/>
+  <path fill="#0f263c" d="M410 308v-34l320-33 48 6 24 10 21 2 52 17 29 12 65 20zm414 0 15-12 24-2 24-12 26-7 20-18 32-3 26-11 15-2 27-21 37-13v101z"/>
+  <path fill="url(#shade)" d="M0 0h1280v308H0z"/>
+  <text x="80" y="191" fill="#fff9ef" font-family="Georgia, 'Times New Roman', serif" font-size="109" letter-spacing="-3">Shiwoo Min</text>
+</svg>
