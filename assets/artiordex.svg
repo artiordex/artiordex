@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="308" viewBox="0 0 1280 308" role="img" aria-labelledby="title desc">
+<title id="title">ARTIORDEX</title><desc id="desc">AI engineering, public data and workflow automation</desc>
+<defs>
+ <linearGradient id="bg" x2="100%" y2="30%"><stop stop-color="#08162f"/><stop offset=".55" stop-color="#0c2145"/><stop offset="1" stop-color="#063958"/></linearGradient>
+ <linearGradient id="ink"><stop stop-color="#397eff" stop-opacity="0"/><stop offset=".32" stop-color="#558eff"/><stop offset=".58" stop-color="#4dffd1"/><stop offset="1" stop-color="#42dffa"/></linearGradient>
+ <pattern id="dot" width="27" height="27" patternUnits="userSpaceOnUse"><circle fill="#80c4ea" fill-opacity=".24" cx="13" cy="13" r="1.1"/></pattern>
+ <clipPath id="round"><rect width="1280" height="308" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#round)">
+ <path fill="url(#bg)" d="M0 0h1280v308H0z"/>
+ <path fill="url(#dot)" d="M774 0h506v308H632z"/>
+ <g transform="translate(88,0)" stroke="url(#ink)" fill="none" stroke-width="1.55"><path d="M525 315 C742 291 754 30 916 38 S1150 286 1255 55" opacity="0.73"/>
+<path d="M525 318 C742 285 754 39 916 43 S1150 276 1255 51" opacity="0.38"/>
+<path d="M525 321 C742 279 754 48 916 48 S1150 266 1255 47" opacity="0.38"/>
+<path d="M525 324 C742 273 754 57 916 53 S1150 256 1255 43" opacity="0.38"/>
+<path d="M525 327 C742 267 754 66 916 58 S1150 246 1255 39" opacity="0.38"/>
+<path d="M525 330 C742 261 754 75 916 63 S1150 236 1255 35" opacity="0.38"/>
+<path d="M525 333 C742 255 754 84 916 68 S1150 226 1255 31" opacity="0.73"/>
+<path d="M525 336 C742 249 754 93 916 73 S1150 216 1255 27" opacity="0.38"/>
+<path d="M525 339 C742 243 754 102 916 78 S1150 206 1255 23" opacity="0.38"/>
+<path d="M525 342 C742 237 754 111 916 83 S1150 196 1255 19" opacity="0.38"/>
+<path d="M525 345 C742 231 754 120 916 88 S1150 186 1255 15" opacity="0.38"/>
+<path d="M525 348 C742 225 754 129 916 93 S1150 176 1255 11" opacity="0.38"/>
+<path d="M525 351 C742 219 754 138 916 98 S1150 166 1255 7" opacity="0.73"/>
+<path d="M525 354 C742 213 754 147 916 103 S1150 156 1255 3" opacity="0.38"/>
+<path d="M525 357 C742 207 754 156 916 108 S1150 146 1255 -1" opacity="0.38"/>
+<path d="M525 360 C742 201 754 165 916 113 S1150 136 1255 -5" opacity="0.38"/>
+<path d="M525 363 C742 195 754 174 916 118 S1150 126 1255 -9" opacity="0.38"/>
+<path d="M525 366 C742 189 754 183 916 123 S1150 116 1255 -13" opacity="0.38"/>
+<path d="M525 369 C742 183 754 192 916 128 S1150 106 1255 -17" opacity="0.73"/>
+<path d="M525 372 C742 177 754 201 916 133 S1150 96 1255 -21" opacity="0.38"/>
+<path d="M525 375 C742 171 754 210 916 138 S1150 86 1255 -25" opacity="0.38"/>
+<path d="M525 378 C742 165 754 219 916 143 S1150 76 1255 -29" opacity="0.38"/>
+<path d="M525 381 C742 159 754 228 916 148 S1150 66 1255 -33" opacity="0.38"/>
+<path d="M525 384 C742 153 754 237 916 153 S1150 56 1255 -37" opacity="0.38"/>
+<path d="M525 387 C742 147 754 246 916 158 S1150 46 1255 -41" opacity="0.73"/>
+<path d="M525 390 C742 141 754 255 916 163 S1150 36 1255 -45" opacity="0.38"/>
+<path d="M525 393 C742 135 754 264 916 168 S1150 26 1255 -49" opacity="0.38"/>
+<path d="M525 396 C742 129 754 273 916 173 S1150 16 1255 -53" opacity="0.38"/>
+<path d="M525 399 C742 123 754 282 916 178 S1150 6 1255 -57" opacity="0.38"/>
+<path d="M525 402 C742 117 754 291 916 183 S1150 -4 1255 -61" opacity="0.38"/>
+<path d="M525 405 C742 111 754 300 916 188 S1150 -14 1255 -65" opacity="0.73"/>
+<path d="M525 408 C742 105 754 309 916 193 S1150 -24 1255 -69" opacity="0.38"/>
+<path d="M525 411 C742 99 754 318 916 198 S1150 -34 1255 -73" opacity="0.38"/>
+<path d="M525 414 C742 93 754 327 916 203 S1150 -44 1255 -77" opacity="0.38"/>
+<path d="M525 417 C742 87 754 336 916 208 S1150 -54 1255 -81" opacity="0.38"/>
+<path d="M525 420 C742 81 754 345 916 213 S1150 -64 1255 -85" opacity="0.38"/>
+<path d="M525 423 C742 75 754 354 916 218 S1150 -74 1255 -89" opacity="0.73"/>
+<path d="M525 426 C742 69 754 363 916 223 S1150 -84 1255 -93" opacity="0.38"/></g>
+ <g transform="translate(68 96)" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M4 5 Q12 17 33 15 Q60 6 87 15 Q108 17 116 5 L110 31 Q118 41 116 58 Q113 88 60 113 Q7 88 4 58 Q2 41 10 31Z" fill="#11395a" stroke="#5ae9dc" stroke-width="5.2"/>
+ <path d="M60 56a24 24 0 1 1-24-24q24 0 24 24a24 24 0 1 0 24-24q-24 0-24 24" fill="none" stroke="#ecfaff" stroke-width="6.5"/>
+ <circle cx="36" cy="56" r="8" fill="#56e4d9"/><circle cx="84" cy="56" r="8" fill="#56e4d9"/>
+ <path d="M50 76l10 14 10-14-10-8z" fill="#5ae9dc"/></g>
+ <text x="217" y="171" fill="#f4fbff" font-family="Arial, Helvetica, sans-serif" font-size="81" font-weight="700" letter-spacing="2.8">ARTIORDEX</text>
+ <text x="222" y="215" fill="#79e9dd" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" letter-spacing="4.1">AI  /  DATA  /  AUTOMATION</text>
+</g></svg>
