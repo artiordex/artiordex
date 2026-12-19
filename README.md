@@ -21,10 +21,10 @@
 
 | Project | 주요 기능 |
 | :--- | :--- |
-| [**mcp-stack**](https://github.com/artiordex/mcp-stack) | 공공 API와 로컬 도구를 연결하고 업무별로 사용할 도구를 구분합니다 |
-| [**vector-engine**](https://github.com/artiordex/vector-engine) | 문서 후보의 유사도를 계산하고 검색 순위와 점수, 근거를 반환합니다 |
-| [**local-vllm**](https://github.com/artiordex/local-vllm) | 로컬 모델이 지정한 자료에서 답을 찾고 출처를 함께 보여줍니다 |
-| [**Northwind**](https://github.com/artiordex/northwind-insights) | Northwind 예제 데이터를 대시보드로 시각화합니다 |
+| [**Kflow**](https://github.com/artiordex/task-flow) | 반복 업무와 에이전트 팀의 실행을 추적하고 검수·승인을 연결합니다 |
+| [**KMCP**](https://github.com/artiordex/mcp-stack) | 공공 API와 로컬 프로젝트 도구를 MCP 게이트웨이로 통합합니다 |
+| [**vector-engine**](https://github.com/artiordex/vector-engine) | Rust·C++에서 벡터 유사도와 검색 순위를 계산합니다 |
+| [**local-vllm**](https://github.com/artiordex/local-vllm) | 로컬 LLM 추론과 문서 검색·출처 표시를 제공합니다 |
 
 **Code**　Rust · C++ · TypeScript · Python<br>
 **Cloud**　Azure · Power BI · Power Platform
